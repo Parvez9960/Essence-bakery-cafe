@@ -1,0 +1,8 @@
+{
+  "name": "Essence Bakery & Cafe",
+  "description": "An ultra-premium immersive web experience for Essence Bakery & Cafe, Nagpur - handcrafted artisan bread, croissants, sourdough pizzas, and specialty coffee.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
