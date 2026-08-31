@@ -62,8 +62,8 @@ export default function SignatureCollection() {
                   <div className="absolute inset-x-0 bottom-0 top-[40%] bg-gradient-to-t from-black/90 to-transparent z-10" />
                   
                   <img
-                    src="/images/Classic-Country-Sourdough.jpg"
-                    alt="Classic Country Sourdough"
+                    src={product.imageUrl}
+                    alt={product.name}
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover group-hover:scale-103 transition-transform duration-1000 ease-out"
                   />
@@ -160,8 +160,8 @@ export default function SignatureCollection() {
                 <div className="md:col-span-5 relative h-[250px] md:h-auto min-h-[300px] bg-black">
                   <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black/20 z-10" />
                   <img
-                    src="/images/Artisan-Butter-Croissant.jpg"
-                    alt="Artisan Butter Croissant"
+                    src={selectedProduct.imageUrl}
+                    alt={selectedProduct.name}
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover"
                   />

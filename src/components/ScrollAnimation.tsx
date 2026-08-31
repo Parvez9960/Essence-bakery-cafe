@@ -32,7 +32,7 @@ export default function ScrollAnimation() {
   // Numerical range of cinematic images
   const frameUrls = Array.from({ length: TOTAL_FRAMES }, (_, i) => {
     const frameNum = String(i + 1).padStart(3, "0");
-    return `/ezgif-frame-${frameNum}.jpg`;
+    return `/frames/ezgif-frame-${frameNum}.jpg`;
   });
 
   // Keep user engaged during images sifting
@@ -99,8 +99,22 @@ export default function ScrollAnimation() {
     const ctx = canvas.getContext("2d", { alpha: false });
     if (!ctx) return;
 
-    const img = imagesRef.current[index];
-    if (!img || !img.complete) return;
+    let img = imagesRef.current[index];
+    if (!img || !img.complete || img.naturalWidth === 0) {
+      for (let offset = 1; offset < TOTAL_FRAMES; offset++) {
+        const prev = imagesRef.current[index - offset];
+        if (prev && prev.complete && prev.naturalWidth > 0) {
+          img = prev;
+          break;
+        }
+        const next = imagesRef.current[index + offset];
+        if (next && next.complete && next.naturalWidth > 0) {
+          img = next;
+          break;
+        }
+      }
+    }
+    if (!img || !img.complete || img.naturalWidth === 0) return;
 
     const canvasWidth = canvas.width;
     const canvasHeight = canvas.height;

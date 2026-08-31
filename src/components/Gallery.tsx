@@ -90,8 +90,8 @@ export default function Gallery() {
                   </div>
 
                   <img
-                    src="/images/essence_cafe_interior.jpg"
-                    alt="Essence Cafe Interior"
+                    src={item.imageUrl}
+                    alt={item.title}
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover scale-101 group-hover:scale-104 transition-transform duration-1000 ease-out"
                   />

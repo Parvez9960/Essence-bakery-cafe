@@ -23,7 +23,7 @@ export const SIGNATURE_PRODUCTS: SignatureProduct[] = [
     description: "The signature loaf that defines Essence. Crafted from our wild starter, hand-shaped and steam-baked.",
     longDescription: "Our sourdough is a testament to natural fermentation. Utilizing organic, stone-milled flour and an 80% hydration ratio, the loaf undergoes a dual-retardation cycle in wicker bannetons. The result is a bold, caramelized, blistered crust with an airy, custard-like open crumb and a sophisticated, tangy profile.",
     price: "₹380",
-    imageUrl: "/src/assets/images/sourdough_display_1781612501064.jpg",
+    imageUrl: "/images/Classic-Country-Sourdough.jpg",
     details: [
       { label: "Fermentation", value: "24 Hours" },
       { label: "Hydration", value: "80%" },
@@ -37,7 +37,7 @@ export const SIGNATURE_PRODUCTS: SignatureProduct[] = [
     description: "Multi-layered viennoiserie crafted with dry butter and long-cold laminated dough.",
     longDescription: "Our croissants are inspired by premium French methods, folded over three days to produce 27 perfect layers of premium butter and elastic dough. Baked at precise heat curves to ensure a spectacular shatter-crisp exterior and a rich, airy feather-light honeycomb interior.",
     price: "₹240",
-    imageUrl: "/src/assets/images/essence_bakery_hero_1781612483934.jpg",
+    imageUrl: "/images/Artisan-Butter-Croissant.jpg",
     details: [
       { label: "Lamination", value: "27 Layers" },
       { label: "Flour", value: "French T55 Style" },
@@ -51,7 +51,7 @@ export const SIGNATURE_PRODUCTS: SignatureProduct[] = [
     description: "Precisely brewed filter coffee showcasing seasonal micro-lots from Chikmagalur.",
     longDescription: "We source our coffee directly from sustainable Indian estates. Brewed meticulously using v60 paper filters, we adjust water temperature and bloom variables weekly based on the degassing profile. Clean, elegant, highlighting notes of stone fruit, brown sugar, and dark orange zest.",
     price: "₹260",
-    imageUrl: "/src/assets/images/specialty_coffee_pour_over_1781612518314.jpg",
+    imageUrl: "/images/Single-Origin Pour-Over.jpg",
     details: [
       { label: "Origin", value: "Chikmagalur / Monsooned Malabar" },
       { label: "Roast", value: "Medium-Light" },
@@ -65,7 +65,7 @@ export const SIGNATURE_PRODUCTS: SignatureProduct[] = [
     description: "48-hour slow-ferment sourdough base baked at 450°C, wild mushrooms, fresh burrata, and white truffle oil.",
     longDescription: "Bringing together baking precision and gourmet savory craft. Our pizzas feature an extra-matured sourdough crust with gorgeous leopard-spotting (cornicione). Topped with a minimalist layer of garlic cream, caramelized onions, hand-picked forest mushrooms, and creamy locally-produced burrata cheese, finished with clean cold-pressed truffle nectar.",
     price: "₹650",
-    imageUrl: "/src/assets/images/sourdough_pizza_1781612553561.jpg",
+    imageUrl: "/images/Truffle-and-Forest-Mushroom-Sourdough-Pizza.jpg",
     details: [
       { label: "Dough Maturation", value: "48 Hours" },
       { label: "Oven Temp", value: "450°C Hearth" },
@@ -179,35 +179,35 @@ export const TESTIMONIALS: Testimonial[] = [
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: "g1",
-    imageUrl: "/src/assets/images/essence_bakery_hero_1781612483934.jpg",
+    imageUrl: "/images/essence_bakery_hero.jpg",
     category: "VIENNOISERIE",
     title: "Croissant Perfection",
     subtitle: "27-layered butter pastry folds"
   },
   {
     id: "g2",
-    imageUrl: "/src/assets/images/sourdough_display_1781612501064.jpg",
+    imageUrl: "/images/sourdough_display.jpg",
     category: "ARTISAN BREAD",
     title: "Blistered Sourdough",
     subtitle: "Woodfired profile sourdough crust"
   },
   {
     id: "g3",
-    imageUrl: "/src/assets/images/specialty_coffee_pour_over_1781612518314.jpg",
+    imageUrl: "/images/specialty_coffee_pour_over.jpg",
     category: "BREWING",
     title: "Specialty Pour-Over",
     subtitle: "Precise water kinetics brewing"
   },
   {
     id: "g4",
-    imageUrl: "/src/assets/images/sourdough_pizza_1781612553561.jpg",
+    imageUrl: "/images/sourdough_pizza.jpg",
     category: "SAVORY",
     title: "Mushroom Truffle Pizza",
     subtitle: "Leopard spotted wood-fired crust"
   },
   {
     id: "g5",
-    imageUrl: "/src/assets/images/essence_cafe_interior_1781612535478.jpg",
+    imageUrl: "/images/essence_cafe_interior.jpg",
     category: "AMBIENCE",
     title: "Wabi-Sabi Cafe Seating",
     subtitle: "Serene atmospheric spacing in Nagpur"
